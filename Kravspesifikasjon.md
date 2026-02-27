@@ -4,17 +4,17 @@ Systemet må kunne registrere nye kunder <br>
 **_Priority: 1_**
 
 # FK 2
-Systemet må kunne redigere brukere
+Systemet må kunne redigere brukere <br>
 **_Priority: 1_**
 
 # FK 3
-Systemet må kunne slette kunder 
+Systemet må kunne slette kunder <br>
 **_Priority: 1_**
 
 # FK 4
-Systemet må kunne søke etter kunder 
+Systemet må kunne søke etter kunder <br>
 **_Priority: 2_**
 
 # FK 5 
-Systemet må kunne filtrere brukere 
+Systemet må kunne filtrere brukere <br>
 **_Priority: 2_**
