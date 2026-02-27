@@ -1,10 +1,12 @@
 -needed-
 # FK 1
-Systemet må kunne registrere nye kunder
+Systemet må kunne registrere nye kunder **_Priority: 1_**
 
 # FK 2
-Systemet må kunne søke etter kunder
+Systemet må kunne søke etter kunder **_Priority: 1_**
 
 # FK 3
-Systemet må kunne slette kunder
+Systemet må kunne slette kunder **_Priority: 1_**
 
+# FK 4 
+Systemet må kunne filtrere brukere **_Priority: 1_**
