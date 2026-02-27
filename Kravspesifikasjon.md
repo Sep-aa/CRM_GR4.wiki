@@ -1,6 +1,6 @@
 -needed-
 # FK 1
-Systemet må kunne registrere nye kunder 
+Systemet må kunne registrere nye kunder <br>
 **_Priority: 1_**
 
 # FK 2
