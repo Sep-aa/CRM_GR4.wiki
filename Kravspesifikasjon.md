@@ -1,6 +1,6 @@
 -needed-
 | FK 1 |
------------------
+|------|
 | Systemet må kunne registrere nye kunder |
 **_Priority: 1_**
 
