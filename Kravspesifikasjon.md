@@ -27,3 +27,7 @@
 | FK 7 |
 |----|
 | syke animasjoner | | **_Priority: 4_** |
+
+| Left Aligned | Center Aligned | Right Aligned |
+|:-------------|:--------------:|--------------:|
+| Data 1      | Data 2        | Data 3       |
