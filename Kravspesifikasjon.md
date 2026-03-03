@@ -22,7 +22,8 @@
 
 | FK 6 |
 |----|
-| Systemet burde være universelt utformet |
+| Systemet burde være universelt utformet | | **_Priority: 3_** |
 
 | FK 7 |
 |----|
+| syke animasjoner | | **_Priority: 4_** |
