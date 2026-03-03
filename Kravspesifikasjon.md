@@ -1,8 +1,8 @@
 #  Kravspesifikasjoner
 
-| FK 1 |
+| FK 1 | |**_Priority: 1_**|
 |----|
-| Systemet må kunne registrere nye kunder | |**_Priority: 1_**|
+| Systemet må kunne registrere nye kunder |
 
 | FK 2 |
 |----|
