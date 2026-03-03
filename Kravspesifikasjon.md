@@ -19,3 +19,10 @@
 | FK 5 |
 |----|
 | Systemet må kunne filtrere brukere | | **_Priority: 2_** |
+
+| FK 6 |
+|----|
+| Systemet burde være universelt utformet |
+
+| FK 7 |
+|----|
