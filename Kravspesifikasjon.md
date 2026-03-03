@@ -3,9 +3,9 @@
 |....|
 | Systemet må kunne registrere nye kunder | |**_Priority: 1_**|
 
-FK 2 
-Systemet må kunne redigere brukere <br>
-**_Priority: 1_**
+| FK 2 |
+|....|
+| Systemet må kunne redigere brukere || **_Priority: 1_** |
 
 # FK 3
 Systemet må kunne slette kunder <br>
