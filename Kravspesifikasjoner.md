@@ -1,6 +1,6 @@
-| ID   | Kravtekst                                  | Prioritet |
-|------|--------------------------------------------|-----------|
-| FK 1  | Systemet må kunne registrere nye kunder    | Høy         |
+| ID   | Kravtekst                                  | Prioritet    |Status  |
+|------|--------------------------------------------|--------------|--------|
+| FK 1  | Systemet må kunne registrere nye kunder    | Høy         | 
 | FK 2  | Systemet må kunne redigere brukere         | Høy         |
 | FK 3  | Systemet må kunne slette kunder            | Høy         |
 | Fk 4  | Systemet må ha god mappe struktur          | Høy         |
