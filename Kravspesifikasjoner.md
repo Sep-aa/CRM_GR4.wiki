@@ -11,3 +11,6 @@
 | FK 9  | Systemet må kunne bytte kunder             | Høy         |
 | FK 10 | Systemet må kunne sette status             | Høy         |
 | FK 11 | Systemet må kunne oppdatere status         | Høy         |
+| FK 12 | Database for kunder                        | Høy         |
+| FK 13 | Database for ansatte                       | Høy         |
+| FK 14 | Database for kunde kontakt person          | Høy         |
